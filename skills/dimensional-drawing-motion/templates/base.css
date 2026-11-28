@@ -1,8 +1,9 @@
-#stage { --ground:#ffffff; --main:#111111; --second:#111112; --accent:#767676; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+#stage { --ground:#ffffff; --main:#111111; --second:#111112; --accent:#767676; color:var(--second); font-family:var(--sans, 'Readex Pro', 'IBM Plex Sans Arabic', system-ui, sans-serif) }
 .ground { position:absolute; inset:0; background:var(--ground) }
 .dw-cam { position:absolute; left:0; top:0; width:1900px; height:1060px; transform-origin:0 0 }
 .dw-svg { position:absolute; left:0; top:0; overflow:visible; --u:1 }
-.dw-svg text { font-family:var(--sans, system-ui, sans-serif); text-transform:uppercase }
+.dw-svg text { font-family:var(--sans, 'Readex Pro', 'IBM Plex Sans Arabic', system-ui, sans-serif); text-transform:uppercase }
+[lang="ar"] .dw-svg text, [dir="rtl"] .dw-svg text, .dw-svg text[lang="ar"] { letter-spacing:0 !important; text-transform:none !important }
 .dw-svg .border { fill:none; stroke:var(--main); stroke-width:1.2 }
 .dw-svg .obj { fill:var(--ground); stroke:var(--main); stroke-width:calc(1.6px * var(--u)); stroke-linejoin:round }
 .dw-svg .well { fill:color-mix(in srgb, var(--second) 5%, var(--ground)); stroke:var(--main); stroke-width:calc(1px * var(--u)) }
